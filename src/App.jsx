@@ -1,13 +1,31 @@
-import { Button } from "@/components/ui/button";
-function App() {
-  return (
-    <>
-      <h1 class="text-3xl font-bold underline bg-amber-500">Hello world!</h1>
-      <div className="flex min-h-svh flex-col items-center justify-center">
-        <Button>Click me</Button>
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import ProductLists from "@/view/ProductLists";
+import Layout from "@/components/Layout";
+
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <Layout />,
+    errorElement: (
+      <div>
+        <h1> 404 - Page Not Found </h1>
       </div>
-    </>
-  );
-}
+    ),
+    children: [
+      {
+        path: "/",
+        element: <ProductLists />,
+      },
+      {
+        path: "product",
+        element: <ProductLists />,
+      },
+    ],
+  },
+]);
+
+const App = () => {
+  return <RouterProvider router={router} />;
+};
 
 export default App;

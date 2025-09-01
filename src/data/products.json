@@ -1,0 +1,134 @@
+[
+  {
+    "id": "1",
+    "title": "Apple AirPods Max Silver",
+    "brand": "brand",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp",
+    "price": 5555,
+    "compareAtPrice": 6990,
+    "rating": 4.6,
+    "reviews": 1000,
+    "isNew": true,
+    "discountPct": 20
+  },
+  {
+    "id": "2",
+    "title": "Apple iPhone Charger",
+    "brand": "Acme",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
+    "price": 1990,
+    "compareAtPrice": 2490,
+    "rating": 4.7,
+    "reviews": 320,
+    "isNew": false,
+    "discountPct": 20
+  },
+  {
+    "id": "3",
+    "title": "Apple MagSafe Battery Pack",
+    "brand": "FitPro",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
+    "price": 1490,
+    "rating": 4.4,
+    "reviews": 210
+  },
+  {
+    "id": "4",
+    "title": "Beats Flex Wireless Earphones",
+    "brand": "Swift",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp",
+    "price": 1290,
+    "compareAtPrice": 1490,
+    "rating": 4.5,
+    "reviews": 73,
+    "discountPct": 13
+  },
+  {
+    "id": "5",
+    "title": "iPhone 12 Silicone Case with MagSafe Plum",
+    "brand": "brand",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
+    "price": 14995,
+    "compareAtPrice": 6990,
+    "rating": 4.6,
+    "reviews": 1000,
+    "isNew": true,
+    "discountPct": 20
+  },
+  {
+    "id": "6",
+    "title": "iPhone 5s",
+    "brand": "Acme",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/1.webp",
+    "price": 1990,
+    "compareAtPrice": 2490,
+    "rating": 4.7,
+    "reviews": 320,
+    "isNew": false,
+    "discountPct": 20
+  },
+  {
+    "id": "7",
+    "title": "Selfie Lamp with iPhone",
+    "brand": "FitPro",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp",
+    "price": 1490,
+    "rating": 4.4,
+    "reviews": 210
+  },
+  {
+    "id": "8",
+    "title": "Selfie Stick Monopod",
+    "brand": "Swift",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp",
+    "price": 1290,
+    "compareAtPrice": 1490,
+    "rating": 4.5,
+    "reviews": 73,
+    "discountPct": 13
+  },
+  {
+    "id": "9",
+    "title": "iPhone 6",
+    "brand": "brand",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-6/thumbnail.webp",
+    "price": 14995,
+    "compareAtPrice": 6990,
+    "rating": 4.6,
+    "reviews": 1000,
+    "isNew": true,
+    "discountPct": 20
+  },
+  {
+    "id": "10",
+    "title": "iPhone 13 Pro",
+    "brand": "Acme",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp",
+    "price": 1990,
+    "compareAtPrice": 2490,
+    "rating": 4.7,
+    "reviews": 320,
+    "isNew": false,
+    "discountPct": 20
+  },
+  {
+    "id": "11",
+    "title": "iPhone X",
+    "brand": "FitPro",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/thumbnail.webp",
+    "price": 1490,
+    "rating": 4.4,
+    "reviews": 210
+  },
+  {
+    "id": "12",
+    "title": "Oppo A57",
+    "brand": "Swift",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/thumbnail.webp",
+    "price": 1290,
+    "compareAtPrice": 1490,
+    "rating": 4.5,
+    "reviews": 73,
+    "discountPct": 13
+  }
+]
