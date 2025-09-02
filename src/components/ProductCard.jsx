@@ -1,3 +1,4 @@
+import toast from "react-hot-toast";
 import { Card, CardContent, CardFooter } from "@/components/ui/card"; // ถ้าไม่มี alias @/ ให้เปลี่ยนเป็นทางRelative
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -64,7 +65,29 @@ export default function ProductCard({ product }) {
         <Button
           variant="destructive"
           className="h-11 w-full rounded-full bg-red-600 !text-white hover:bg-red-700 focus-visible:!ring-2 focus-visible:ring-red-500"
-          onClick={() => add(product.id, 1)}
+          onClick={() => {
+            // เรียก logic เดิม
+            const r = add(product.id, 1);
+
+            // ถ้า add เป็น async (คืน Promise) -> ใช้ toast.promise
+            if (r?.then) {
+              toast.promise(
+                r,
+                {
+                  loading: "กำลังเพิ่มสินค้า...",
+                  success: `เพิ่ม ${product.title} ลงตะกร้าแล้ว`,
+                  error: "เพิ่มสินค้าไม่สำเร็จ",
+                },
+                { success: { duration: 1500 } }
+              );
+            } else {
+              // ถ้าเป็น sync -> ยิง success ตรง ๆ
+              toast.success(`เพิ่ม ${product.title} ลงตะกร้าแล้ว`, {
+                id: `add-${product.id}`, // กันเด้งซ้ำ ๆ ระหว่างคลิกเร็ว
+                duration: 1500,
+              });
+            }
+          }}
         >
           <ShoppingCart className="mr-2 h-5 w-5" /> เพิ่มลงตะกร้า
           {qtyOf(product.id) > 0 && (
