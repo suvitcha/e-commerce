@@ -1,6 +1,7 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import ProductLists from "@/view/ProductLists";
 import Layout from "@/components/Layout";
+import ProductLists from "@/view/ProductLists";
+import Cart from "@/view/Cart";
 
 const router = createBrowserRouter([
   {
@@ -19,6 +20,10 @@ const router = createBrowserRouter([
       {
         path: "product",
         element: <ProductLists />,
+      },
+      {
+        path: "cart",
+        element: <Cart />,
       },
     ],
   },

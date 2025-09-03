@@ -1,6 +1,7 @@
 "use client";
 import * as React from "react";
 import { useEffect, useState, useRef, useId, useMemo } from "react";
+import { Link } from "react-router-dom";
 import { useProducts } from "@/context/ProductsContext";
 import { useCart } from "@/context/CartContext";
 import { SearchIcon } from "lucide-react";
@@ -190,17 +191,15 @@ export const Navbar04 = React.forwardRef(
                         <Button
                           size="sm"
                           className="mt-0.5 w-full text-left text-sm"
-                          onClick={(e) => {
-                            e.preventDefault();
-                            if (onCartClick) onCartClick();
-                          }}
                         >
-                          <span className="flex items-baseline gap-2">
-                            {cartText}
-                            <span className="text-primary-foreground/60 text-xs">
-                              {cartCount}
+                          <Link to="/cart">
+                            <span className="flex items-baseline gap-2">
+                              {cartText}
+                              <span className="text-primary-foreground/60 text-xs">
+                                {cartCount}
+                              </span>
                             </span>
-                          </span>
+                          </Link>
                         </Button>
                       </NavigationMenuItem>
                     </NavigationMenuList>
@@ -259,17 +258,15 @@ export const Navbar04 = React.forwardRef(
                   <Button
                     size="sm"
                     className="text-sm font-medium px-4 h-9 rounded-md shadow-sm"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      if (onCartClick) onCartClick();
-                    }}
                   >
-                    <span className="flex items-baseline gap-2">
-                      {cartText}
-                      <span className="text-primary-foreground text-xs">
-                        {totalQty}
+                    <Link to="/cart">
+                      <span className="flex items-baseline gap-2">
+                        {cartText}
+                        <span className="text-primary-foreground text-xs">
+                          {totalQty}
+                        </span>
                       </span>
-                    </span>
+                    </Link>
                   </Button>
                   <Button
                     variant="ghost"
