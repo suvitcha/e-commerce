@@ -23,7 +23,7 @@ const Cart = () => {
     <div className="container mx-auto px-4 py-6 md:py-10">
       <div className="mb-6 flex items-center gap-3">
         <ShoppingCart className="h-6 w-6" />
-        <h1 className="text-2xl font-semibold tracking-tight">ตะกร้าสินค้า</h1>
+        <h1 className="text-2xl font-semibold tracking-tight">ตระกร้าสินค้า</h1>
         <Badge variant="secondary" className="ml-1">
           {" "}
           รายการ

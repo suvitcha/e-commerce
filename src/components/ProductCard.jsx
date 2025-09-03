@@ -7,7 +7,7 @@ import { useCart } from "@/context/CartContext";
 
 // ✅ ชื่อคอมโพเนนต์ต้อง PascalCase และตรงกับที่ถูกเรียกใช้
 export default function ProductCard({ product }) {
-  const { add, qtyOf } = useCart();
+  const { add, qtyOf, remove } = useCart();
   return (
     <Card className="group flex h-full flex-col overflow-hidden py-0 rounded-2xl border border-gray-200/70 bg-white shadow-sm transition-all hover:shadow-lg">
       {/* รูป */}
@@ -96,6 +96,8 @@ export default function ProductCard({ product }) {
             </span>
           )}
         </Button>
+
+        <Button onClick={() => remove(product.id, 1)}></Button>
       </CardFooter>
     </Card>
   );
